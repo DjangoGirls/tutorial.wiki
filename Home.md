@@ -1,1 +1,1 @@
-Welcome to the tutorial wiki!
+Welcome to the Django Girls tutorial wiki!
