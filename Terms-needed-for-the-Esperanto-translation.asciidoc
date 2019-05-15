@@ -1,0 +1,76 @@
+////
+Note that this wiki page uses AsciiDoc syntax, not MarkDown, because definition lists are easier to write in AsciiDoc.
+////
+
+This is a working document, to collect terms in https://tutorial.djangogirls.org/en/[the English original] of the tutorial of which we need an Esperanto equivalent to be able to translate the tutorial to Esperanto.
+
+This isn't a finished glossary, and probably never will. (If it were, it'd belong https://github.com/DjangoGirls/tutorial/blob/master/en/GLOSSARY.md[into the tutorial itself], not here on the wiki.) Please excuse the mix of German and English.
+
+== What Esperanto term should we use for
+
+do::
+as in "to _do_ the tutorial" (:de:absolvieren, machen, durcharbeiten)
+
+on::
+as in "_on_ a (web) page" (:de: "_auf_ einer (Web-)Seite")
+* Kiu prepozicio oni uzu por tio?
+** _sur_?
+** _en_?
+** ...?
+
+on::
+as in "install _on_ a computer"
+* Kiu prepozicio oni uzu por tio?
+** _sur_?
+** _en_?
+** ...?
+
+code editor::
+a plain text editor specialized for code
+
+open source, open-source::
+(adjektivisch verwendet: "The editor is open source." "An open-source editor.")
+
+Python::
+(the programming language)
+
+IDE, Integrated Development Environment::
+
+powerful | :de:mächtig::
+(im Sinne des Funktionsumfangs einer Software, eines Werkzeugs)
+
+operating system | :de:Betriebssystem::
+
+Word::
+The text processor included in Microsoft Office
+
+Notepad::
+The text editor included in Microsoft Windows
+
+plain text::
+(https://esperanto.stackexchange.com/a/5173/1576[Vorschlag von Vanege auf StackExchange] : "kruda teksto")
+
+Rich Text Format, RTF::
+Das Dateiformat von Microsoft WordPad, siehe https://de.wikipedia.org/wiki/Rich_Text_Format[Wikipedia]
+
+feature::
+:de:Funktion, die eine Software bietet
+
+syntax highlighting::
+
+command line::
+(noun; :de:Kommandozeile, Eingabe-Aufforderung)
+
+command line::
+(adjectivally; e.g. "command line application")
+
+command line interface::
+
+workshop::
+(Im Sinne einer Hands-On-Kurs-Veranstaltung, nicht eines Werkstatt-Ortes)
+
+"enter"::
+(Name of the key that produces line breaks; :de:Name der Eingabe-Taste)
+
+server::
+a computer (or software/process/program) offering a service
