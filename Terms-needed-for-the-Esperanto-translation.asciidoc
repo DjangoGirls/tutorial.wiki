@@ -4,7 +4,7 @@ Note that this wiki page uses AsciiDoc syntax, not MarkDown, because definition 
 
 This is a working document, to collect terms in https://tutorial.djangogirls.org/en/[the English original] of the tutorial of which we need an Esperanto equivalent to be able to translate the tutorial to Esperanto.
 
-This isn't a finished glossary, and probably never will. (If it were, it'd belong https://github.com/DjangoGirls/tutorial/blob/master/en/GLOSSARY.md[into the tutorial itself], not here on the wiki.) Please excuse the mix of German and English.
+*This isn't a finished glossary*, and probably never will. (If it were, it'd belong https://github.com/DjangoGirls/tutorial/blob/master/en/GLOSSARY.md[into the tutorial itself], not here on the wiki.) Please excuse the mix of German and English.
 
 == What Esperanto term should we use for
 
