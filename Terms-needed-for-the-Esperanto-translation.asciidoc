@@ -65,6 +65,7 @@ command line::
 (adjectivally; e.g. "command line application")
 
 command line interface::
+(noun)
 
 workshop::
 (Im Sinne einer Hands-On-Kurs-Veranstaltung, nicht eines Werkstatt-Ortes)
