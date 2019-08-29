@@ -6,72 +6,122 @@ This is a working document, to collect terms in https://tutorial.djangogirls.org
 
 *This isn't a finished glossary*, and probably never will. (If it were, it'd belong https://github.com/DjangoGirls/tutorial/blob/master/en/GLOSSARY.md[into the tutorial itself], not here on the wiki.) Please excuse the mix of German and English.
 
-== What Esperanto term should we use for
+== The Esperanto terms we should use for
 
 do::
 as in "to _do_ the tutorial" (:de:absolvieren, machen, durcharbeiten)
+* &rarr; eble "_tralabori_". **Se eblas, furmuli tia alie.**
 
 on::
-as in "_on_ a (web) page" (:de: "_auf_ einer (Web-)Seite")
-* Kiu prepozicio oni uzu por tio?
-** _sur_?
-** _en_?
-** ...?
+as in "_on_ a website", "_on_ a (web) page" (:de: "_auf_ einer (Web-)Seite")
+* _**en** retejo_ (website), _**en** retpaĝo_ ((web) page), _**en** paĝo_ (page, even a physical one made from paper if it's about the content, not the printing ink) (_**ne** "sur"_)
 
 on::
 as in "install _on_ a computer"
-* Kiu prepozicio oni uzu por tio?
-** _sur_?
-** _en_?
-** ...?
+* _instali `ion` **en** komputilo**n**_
+* less specific, can also mean data entry / typing or downloading: _**enkomputiligi**_ `ion` (verbatim: "to into-computer-put")
 
 code editor::
 a plain text editor specialized for code
+* _**kodredaktilo**_
+* _fontkodredaktilo_ (only needed where the type of code to be edited by such a tool or program isn't evident, i.e. when you'd also have to use the more explicit "source code editor" in English, which probably never occurs in the tutorial.)
 
 open source, open-source::
 (adjektivisch verwendet: "The editor is open source." "An open-source editor.")
+* _**malfermitfonta**_
+* _**malfermitfonte**_ (advervial)
 
 Python::
 (the programming language)
+* **_Pitono_** (kun manusklo: "P", ne "p")
+* _Python_ (avoid where possible, because letter "y" shouldn't occur in Esperanto)
 
 IDE, Integrated Development Environment::
+* Jam ne estas klare. Ĉu
+** _integrita dislvolvilĉirkaŭaĵo_ (?)
+** _integrita dislvolvĉirkaŭaĵo_ (?)
+** _integrita disvolvilo_ (?)
+** _integrita disvolvo_ (?)
 
 powerful | :de:mächtig::
 (im Sinne des Funktionsumfangs einer Software, eines Werkzeugs)
+* _**pova**_
+* _povega_ ("very powerful")
 
 operating system | :de:Betriebssystem::
+* laborsistemo
+* funkciiga sistemo
 
 Word::
 The text processor included in Microsoft Office
+* _**Vorto (Word)**_ (kun manusklo: "V", ne "v")
+** (nur "Word" ne estas bona, ĉar Esperanto ne havas literon "W".)
+** "Vord" aus "Vordo" ankaŭ ne bonas
+*** (kial?)
 
 Notepad::
 The text editor included in Microsoft Windows
+* _**Notepado**_ (pronounced /no̞te̞pädo̞/ (4 syllables))
 
 plain text::
 (https://esperanto.stackexchange.com/a/5173/1576[Vorschlag von Vanege auf StackExchange] : "kruda teksto")
+* _**purteksto**_
 
 Rich Text Format, RTF::
 Das Dateiformat von Microsoft WordPad, siehe https://de.wikipedia.org/wiki/Rich_Text_Format[Wikipedia]
+* _**riĉtekstformato**_
 
 feature::
 :de:Funktion, die eine Software bietet
+* _**funkcio**_
+* _eblo_ (Fähigkeit)
+
+feature::
+:de:Eigenschaft / Eigenheit einer Software
+* _eco_
+* _qualito_
 
 syntax highlighting::
+* _**sintaksmarkado**_
 
 command line::
 (noun; :de:Kommandozeile, Eingabe-Aufforderung)
+* _**ordon-enigilo**_ (se temas pri programo)
 
 command line::
 (adjectivally; e.g. "command line application")
+* _**ordon-eniga**_
+* ekz. _**ordon-eniga** aplikaĵo_
 
 command line interface::
 (noun)
+* _**ordon-eniga konektilo**_
 
 workshop::
 (Im Sinne einer Hands-On-Kurs-Veranstaltung, nicht eines Werkstatt-Ortes)
+* _**seminario**_
+
+workshop::
+(Im Sinne der Gruppe der Teilnehmenden an einer solchen Veranstaltung.)
+* _studgrupo_
+* _seminarianaro_
 
 "enter"::
-(Name of the key that produces line breaks; :de:Name der Eingabe-Taste)
+(Name of the key that produces line breaks; :de:Name der Eingabe-Taste, Befehls-Taste)
+* _**ordon-klavo**_
 
 server::
-a computer (or software/process/program) offering a service
+a computer offering a service / taking the "server" role in a net protocol
+* _**servilo**_
+
+server::
+a software/program offering a service / taking the "server" role in a net protocol
+* _**servil-programo**_
+
+server::
+a process offering a service / taking the "server" role in a net protocol
+* ne klara. Eble ankaŭ _servil-programo_?
+
+server::
+the "server" role in a net protocol
+* (_servisto_)
