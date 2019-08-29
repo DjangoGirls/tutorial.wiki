@@ -10,7 +10,7 @@ This is a working document, to collect terms in https://tutorial.djangogirls.org
 
 do::
 as in "to _do_ the tutorial" (:de:absolvieren, machen, durcharbeiten)
-* &rarr; eble "_tralabori_". **Se eblas, furmuli tia alie.**
+* eble "_tralabori_". **Se eblas, furmuli tia alie.**
 
 on::
 as in "_on_ a website", "_on_ a (web) page" (:de: "_auf_ einer (Web-)Seite")
