@@ -37,6 +37,12 @@ Python::
 * _Python_ (avoid where possible, because letter "y" shouldn't occur in Esperanto)
 
 IDE, Integrated Development Environment::
+* https://crowdin.com/translate/django-girls-tutorial/294/en-eo#8607[context]:
++
+[quote]
+____
+Most Python programmers use complex but extremely powerful IDEs (Integrated Development Environments), such as PyCharm.
+____
 * Jam ne estas klare. Ĉu
 ** _integrita dislvolvilĉirkaŭaĵo_ (?)
 ** _integrita dislvolvĉirkaŭaĵo_ (?)
